@@ -4,7 +4,7 @@ This is a home project where I have set up a SIEM environment with Wazuh on Ubun
 
 ## Architecture
 
-- Wazuh Manager + Indexer + Dashboard on Ubuntu Server (192.168.0.167)
+- Wazuh Manager + Indexer + Dashboard on Ubuntu Server ()
 - One or more Ubuntu agents with Wazuh Agent installed
 - VirtualBox with bridged network so that all VMs are on the same subnet
 
